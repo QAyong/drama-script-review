@@ -1,0 +1,298 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-11-30",
+  "purpose": "Source and version registry for script-only drama-script-review maintenance. Only script-applicable provisions enter rules-master.json.",
+  "documents": [
+    {
+      "source_ids": [
+        "SV-2021"
+      ],
+      "document": "《网络短视频内容审核标准细则（2021修订）》",
+      "issuer": "中国网络视听节目服务协会",
+      "published_at": null,
+      "effective_at": null,
+      "url": null,
+      "verification": "legacy_metadata_and_runtime_text",
+      "scope": "script",
+      "status": "active",
+      "notes": "原笔记附有本地 DOC；本次未重新取得协会在线全文。"
+    },
+    {
+      "source_ids": [
+        "DY-20260407"
+      ],
+      "document": "抖音/红果《真人/动画微短剧（漫剧）内容创作建议》2026-04-07版",
+      "issuer": "抖音/红果",
+      "published_at": "2026-04-07",
+      "effective_at": "2026-04-07",
+      "url": "https://support.oceanengine.com/support/content/207462 ; https://support.oceanengine.com/support/content/207461",
+      "verification": "legacy_metadata_and_runtime_text",
+      "scope": "script",
+      "status": "active",
+      "notes": "现有规则库版本；不得在未做版本比对前当作9月21日更新版。"
+    },
+    {
+      "source_ids": [
+        "DY-20260921"
+      ],
+      "document": "《动画微短剧（漫剧）内容创作建议》页面更新版",
+      "issuer": "抖音/红果",
+      "published_at": null,
+      "effective_at": null,
+      "url": "https://support.oceanengine.com/support/content/207461?mappingType=2&pageId=598&spaceId=467&timestamp=1783942131499",
+      "verification": "search_index_update_date_only",
+      "scope": "platform_pending",
+      "status": "pending_diff",
+      "notes": "搜索索引显示2026-09-21 02:35:53更新；动态页面及附件正文尚未完整取得，不与4月7日版直接合并。"
+    },
+    {
+      "source_ids": [
+        "MP-BAZONG-20241122"
+      ],
+      "document": "《管理提示（“霸总”微短剧）》",
+      "issuer": "国家广播电视总局网络视听节目管理司",
+      "published_at": "2024-11-22",
+      "effective_at": null,
+      "url": "https://www.cnsa.cn/art/2024/11/26/art_1955_46047.html",
+      "verification": "association_full_report",
+      "scope": "script",
+      "status": "active",
+      "notes": "已覆盖企业家形象、拜金炫富、婚恋观、不劳而获及片名引流。"
+    },
+    {
+      "source_ids": [
+        "MP-MIDDLE-AGE-20241031"
+      ],
+      "document": "《管理提示（中老年题材微短剧）》",
+      "issuer": "国家广播电视总局网络视听节目管理司",
+      "published_at": "2024-10-31",
+      "effective_at": null,
+      "url": null,
+      "verification": "legacy_metadata_and_runtime_text",
+      "scope": "script",
+      "status": "active",
+      "notes": "原笔记附有本地 DOCX。"
+    },
+    {
+      "source_ids": [
+        "MP-WAR-20250721"
+      ],
+      "document": "《管理提示（关于抗战题材微短剧）》",
+      "issuer": "国家广播电视总局网络视听节目管理司",
+      "published_at": "2025-07-21",
+      "effective_at": null,
+      "url": null,
+      "verification": "legacy_metadata_and_runtime_text",
+      "scope": "script",
+      "status": "active",
+      "notes": "原笔记附有本地 DOCX。"
+    },
+    {
+      "source_ids": [
+        "MP-SHUANG-20250312"
+      ],
+      "document": "《管理提示（微短剧要“爽”而有度）》",
+      "issuer": "国家广播电视总局网络视听节目管理司",
+      "published_at": "2025-03-12",
+      "effective_at": null,
+      "url": null,
+      "verification": "legacy_metadata_and_runtime_text",
+      "scope": "script",
+      "status": "active",
+      "notes": "原笔记附有本地 DOCX。"
+    },
+    {
+      "source_ids": [
+        "MP-AI-MAGIC-20241207"
+      ],
+      "document": "《管理提示（AI魔改）》",
+      "issuer": "国家广播电视总局网络视听节目管理司",
+      "published_at": "2024-12-07",
+      "effective_at": null,
+      "url": "https://www.nrta.gov.cn/art/2024/12/10/art_3731_69779.html",
+      "verification": "official_report",
+      "scope": "script",
+      "status": "active",
+      "notes": "已覆盖经典IP、显著提示和侵权排查。"
+    },
+    {
+      "source_ids": [
+        "MP-ANIMATION-20251109"
+      ],
+      "document": "《管理提示（不良动画微短剧和动画短视频专项治理）》",
+      "issuer": "国家广播电视总局网络视听节目管理司",
+      "published_at": "2025-11-09",
+      "effective_at": null,
+      "url": "https://news.cnr.cn/native/gd/kx/20251109/t20251109_527424483.shtml",
+      "verification": "authoritative_media_report",
+      "scope": "script",
+      "status": "active",
+      "notes": "已形成R-MP-025至R-MP-035；剧本与非剧本条目分开放置。"
+    },
+    {
+      "source_ids": [
+        "MP-AI-MAGIC-20251231"
+      ],
+      "document": "《国家广播电视总局部署开展“AI魔改”视频专项治理》",
+      "issuer": "国家广播电视总局",
+      "published_at": "2025-12-31",
+      "effective_at": "2026-01-01",
+      "url": "https://www.nrta.gov.cn/art/2025/12/31/art_114_72205.html",
+      "verification": "official_full_text",
+      "scope": "script",
+      "status": "active",
+      "notes": "已存在R-MP-036至R-MP-039；本次仅将登记出处升级为总局官网。"
+    },
+    {
+      "source_ids": [
+        "MP-CHILD-20260108"
+      ],
+      "document": "《管理提示（儿童类微短剧）》",
+      "issuer": "国家广播电视总局网络视听节目管理司",
+      "published_at": "2026-01-08",
+      "effective_at": null,
+      "url": "http://ent.people.com.cn/n1/2026/0108/c1012-40641709.html",
+      "verification": "xinhua_full_report",
+      "scope": "script",
+      "status": "active",
+      "notes": "修正原笔记“2025年初”的日期；儿童演员负荷、监护人同意等不进入剧本主库。"
+    },
+    {
+      "source_ids": [
+        "MP-AGRI-20260821"
+      ],
+      "document": "《管理提示（“三农”题材微短剧）》",
+      "issuer": "国家广播电视总局网络视听节目管理司",
+      "published_at": "2026-08-21",
+      "effective_at": null,
+      "url": "https://www.news.cn/20260821/67e402dcf35c4ab7a3494590105046d3/c.html",
+      "verification": "xinhua_full_report",
+      "scope": "script",
+      "status": "active",
+      "notes": "新增R-MP-042。"
+    },
+    {
+      "source_ids": [
+        "MP-TITLE-20241220"
+      ],
+      "document": "《管理提示（加强微短剧片名审核）》",
+      "issuer": "国家广播电视总局网络视听节目管理司",
+      "published_at": "2024-12-20",
+      "effective_at": null,
+      "url": "https://news.qq.com/rain/a/20241221A078YH00",
+      "verification": "beijing_youth_daily_report",
+      "scope": "script",
+      "status": "active",
+      "notes": "内容导向并入R-DY-049；纯体例和艺术性要求不作为独立剧本质量命中。"
+    },
+    {
+      "source_ids": [
+        "MP-ANTIABSURD-20250711"
+      ],
+      "document": "《管理提示（杜绝微短剧过度娱乐化和反智化倾向）》",
+      "issuer": "国家广播电视总局网络视听节目管理司",
+      "published_at": "2025-07-11",
+      "effective_at": null,
+      "url": "https://www.tvoao.com/a/221678.aspx",
+      "verification": "industry_media_full_report",
+      "scope": "script",
+      "status": "active",
+      "notes": "实质内容沿用R-MP-002/003/005，仅补挂来源。"
+    },
+    {
+      "source_ids": [
+        "MP-ANIMATION-MGMT-20250908"
+      ],
+      "document": "《管理提示（动画微短剧管理）》",
+      "issuer": "国家广播电视总局网络视听节目管理司",
+      "published_at": "2025-09-08",
+      "effective_at": null,
+      "url": "https://www.sohu.com/a/933529327_121124379",
+      "verification": "industry_media_full_report",
+      "scope": "script",
+      "status": "active",
+      "notes": "未成年人审核口径补挂R-MP-035；分类审核和平台月报属于非剧本事项。"
+    },
+    {
+      "source_ids": [
+        "GOV-SWEEP-20260601"
+      ],
+      "document": "《微短剧有害低俗内容和侵权盗版专项治理》",
+      "issuer": "国家广播电视总局",
+      "published_at": "2026-06-03",
+      "effective_at": "2026-06-01",
+      "url": "https://www.nrta.gov.cn/art/2026/6/3/art_114_73404.html",
+      "verification": "official_full_text",
+      "scope": "script",
+      "status": "active",
+      "notes": "八类问题大多已有规则；本次只补挂剧本规则来源。"
+    },
+    {
+      "source_ids": [
+        "GOV-SWEEP-20261101"
+      ],
+      "document": "《新一轮微短剧低俗化同质化专项治理》",
+      "issuer": "国家广播电视总局",
+      "published_at": "2026-11-06",
+      "effective_at": "2026-11-01",
+      "url": "https://www.nrta.gov.cn/art/2026/11/6/art_114_74410.html",
+      "verification": "official_full_text",
+      "scope": "script",
+      "status": "active",
+      "notes": "剧本内容补挂既有规则；盗脸偷声、换名反复播出和算法推荐留在非剧本范围。"
+    },
+    {
+      "source_ids": [
+        "REG-WSJ-25-01",
+        "REG-WSJ-25-02",
+        "REG-WSJ-25-03",
+        "REG-WSJ-25-04",
+        "REG-WSJ-25-05",
+        "REG-WSJ-25-06",
+        "REG-WSJ-25-07",
+        "REG-WSJ-25-08",
+        "REG-WSJ-25-09",
+        "REG-WSJ-25-10",
+        "REG-WSJ-25-11",
+        "REG-WSJ-26"
+      ],
+      "document": "《微短剧发展管理办法》",
+      "issuer": "国家广播电视总局",
+      "published_at": "2026-07-30",
+      "effective_at": "2026-09-01",
+      "url": "https://www.nrta.gov.cn/art/2026/7/31/art_1588_73827.html",
+      "verification": "official_full_text",
+      "scope": "script",
+      "status": "active",
+      "notes": "第25条按语义补挂既有规则，新增R-REG-001虚假信息；第26条新增R-REG-002；备案、许可、平台责任和第34条逐集AI标识属非剧本事项。"
+    },
+    {
+      "source_ids": [
+        "GOV-2022-345"
+      ],
+      "document": "《关于进一步加强网络微短剧管理 实施创作提升计划有关工作的通知》",
+      "issuer": "国家广播电视总局办公厅",
+      "published_at": "2022-11-14",
+      "effective_at": null,
+      "url": "https://www.nrta.gov.cn/art/2022/12/27/art_110_63202.html",
+      "verification": "official_full_text",
+      "scope": "script",
+      "status": "registered_not_fully_mapped",
+      "notes": "广电办发〔2022〕345号；作为早期制度来源登记，后续按需补历史映射。"
+    },
+    {
+      "source_ids": [
+        "GOV-2024-35"
+      ],
+      "document": "《关于进一步统筹发展和安全促进网络微短剧行业健康繁荣发展的通知》",
+      "issuer": "国家广播电视总局办公厅",
+      "published_at": "2024-02-05",
+      "effective_at": null,
+      "url": "https://www.nrta.gov.cn/art/2025/2/5/art_113_70148.html",
+      "verification": "official_full_text",
+      "scope": "script",
+      "status": "registered_not_fully_mapped",
+      "notes": "广电办发〔2024〕35号；其中旧分类金额已由后续标准调整，不将旧数值写成现行口径。"
+    }
+  ]
+}

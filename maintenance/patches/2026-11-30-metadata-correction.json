@@ -1,0 +1,25 @@
+{
+  "patch_id": "drama-script-source-metadata-correction-2026-11-30",
+  "date": "2026-11-30",
+  "actions": [
+    {
+      "op": "update_sources",
+      "source_ids": [
+        "MP-BAZONG-20241122",
+        "MP-MIDDLE-AGE-20241031",
+        "MP-WAR-20250721",
+        "MP-SHUANG-20250312",
+        "MP-AI-MAGIC-20241207",
+        "MP-ANIMATION-20251109",
+        "MP-CHILD-20260108",
+        "MP-AGRI-20260821",
+        "MP-TITLE-20241220",
+        "MP-ANTIABSURD-20250711",
+        "MP-ANIMATION-MGMT-20250908"
+      ],
+      "set": {
+        "effective_at": null
+      }
+    }
+  ]
+}
