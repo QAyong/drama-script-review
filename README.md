@@ -1,5 +1,7 @@
 # drama-script-review
 
+中文说明：[README.zh-CN.md](README.zh-CN.md)
+
 Agent skill for reviewing a Chinese short-drama script against mainland Chinese short-drama and short-video content rules.
 
 It checks compliance only. It does not score pacing, hooks, or story quality, and it does not rewrite the script.
