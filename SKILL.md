@@ -38,7 +38,7 @@ Do not read `references/series/` or `references/rules/` before the matching chec
    b. **Write a split script for THIS format.** Put it at `<work_dir>/split_this.py` (kept on disk so the split is reproducible and auditable). It must read the original file and write, directly:
       - `<work_dir>/meta.md` — front matter before episode 1 (may be absent)
       - `<work_dir>/episodes/E01.md` … `ENN.md` — one file per episode, content copied **verbatim, line for line**, including the heading line itself
-      - `<work_dir>/manifest.json` — `source`, `total_lines`, `episode_count`, `episodes[]` with `episode_id`/`episode_num`/`heading`/`start_line`/`end_line`
+      - `<work_dir>/manifest.json` — `source`, `total_lines`, `episode_count`, `episodes[]` with `episode_id`/`episode_num`/`file` (e.g. `episodes/E01.md`)/`heading`/`start_line`/`end_line`
 
       Never retype or paraphrase script text. Slice by line index so bytes are preserved. Do not run `split_script.py` without `--inspect`: its heading parser must not decide episode boundaries, including when the headings look standard. A lossless later check cannot tell that two episodes were merged into one file.
 
@@ -77,11 +77,19 @@ Do not start Step 2 until Step 1 is finished.
 
 ### Step 2: Review each episode (per-episode external state)
 
-Process `episodes/E01.md`…`ENN.md` sequentially (skip an episode whose `<work_dir>/reviews/Exx.json` already exists when resuming unless that episode changed; if the host orchestrator fans out isolated episode workers, each worker still writes the same `reviews/Exx.json` contract).
+Review each episode independently. On resume, reuse a completed review only if its episode text is unchanged and its file is a readable JSON object with the matching `scope` and a `findings` array. Both execution modes use the episode procedure and JSON contract below.
+
+**Optional subagent review (work directory mode, after Step 1).** When multiple episodes remain and the host exposes authorized subagents that can read the input files and write to the work directory, use them to distribute Step 2 (e.g. XTLaw `lexora_agents`). Otherwise, including short pasted mode, the lead agent reviews episodes in order.
+
+1. Assign disjoint episode batches in isolated contexts, sized to the workers’ context and the host’s available slots. Give each worker the skill and work directory paths, its episode IDs and manifest episode numbers, and the instruction to execute Step 2 only. For the review, each worker uses only its assigned episode texts, the single-episode checklist, and the selected `Sxx` files.
+2. Each worker writes only its assigned `reviews/Exx.json` files and reports which episodes finished. Review one episode at a time within a batch. Write a result even when there are no findings (`"findings": []`). Use the assigned episode ID for `scope` and the manifest episode number in each finding’s `episode` label (e.g. `第1集`).
+3. The lead agent waits for workers to finish, then checks the expected files against `manifest.json`. Accept an episode only when the worker reports it complete and the file is a readable JSON object with the matching `scope` and a `findings` array. Review missing, incomplete, or malformed results locally. For a failed or interrupted assignment, confirm its writer has stopped before taking over its files. Start Step 3 once every episode in scope has a completed review. The lead agent handles Steps 3 and 4.
+
+**Per-episode procedure**
 
 For each episode, read [references/short-checklist.md](references/short-checklist.md) once. Select every S item (`S01`–`S16`) whose trigger signals match that episode's dialogue, written action, props, character behavior, or plot result. For each selected `Sxx`, read `references/rules/Sxx.md` and no other file in `rules/`.
 
-In `<work_dir>` mode, write `<work_dir>/reviews/Exx.json`:
+In `<work_dir>` mode, write the complete result to `<work_dir>/reviews/Exx.json` after finishing the episode:
 ```json
 {
   "scope": "E01",
@@ -95,7 +103,7 @@ In `<work_dir>` mode, write `<work_dir>/reviews/Exx.json`:
 
 ### Step 3: Re-review findings against the plot skeleton
 
-Do this once, after every `reviews/*.json` exists and before `verify_and_merge.py`. Do not re-read either checklist or open any new `Wxx` / `Sxx` file. Do not add findings. If episode workers ran separately, this pass happens once after their files are all present, not inside each worker.
+The lead agent does this once, after every in-scope review is complete and before `verify_and_merge.py`. Do not re-read either checklist or open any new `Wxx` / `Sxx` file. Do not add findings.
 
 Read `skeleton.md` plus the findings in `reviews/series.json` and `reviews/Exx.json`. For a short paste with no skeleton, read that paste once as the plot map.
 
