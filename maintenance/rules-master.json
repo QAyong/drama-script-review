@@ -2,7 +2,7 @@
   "schema_version": 1,
   "library": "drama-script-review",
   "scope": "script_only",
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-02",
   "baseline": {
     "date": "2026-11-30",
     "rule_count": 167,
@@ -500,17 +500,35 @@
           "verification": "legacy_source_metadata_and_runtime_text",
           "original_text": "现代场景下，宣扬封建落后、违反现代婚姻观念乃至法律的一对多婚恋关系；创作建议：严格避免 ；现代场景下，故事主要正面人物存在一对多的婚姻设定或暧昧桥段 ；人物明确对一对多婚恋关系表达赞扬、鼓励言行",
           "display": "抖音官方短剧创作建议（2026-04-07抖音/红果《真人/动画微短剧（漫剧）内容创作建议》）"
+        },
+        {
+          "source_id": "GOV-MEETING-20261201-01",
+          "document": "《国家广播电视总局召开微短剧专项治理推进会》",
+          "issuer": "国家广播电视总局",
+          "clause_or_date": "治理举措第一项",
+          "published_at": "2026-12-01",
+          "effective_at": null,
+          "url": "https://www.nrta.gov.cn/col/col112/art/2026/art_b3d6552e972a4bdaaf1143659e9e9fd7.html",
+          "retrieved_at": "2026-12-02",
+          "verification": "official_report",
+          "original_text": "一是坚决纠治有害低俗内容。坚决清除各类有害微短剧，整治拜金炫富、不良婚恋、渲染暴力、封建糟粕等低俗内容，强化榜单、推荐流、剧场页治理，严厉打击低俗片名和宣推素材等。",
+          "display": "《国家广播电视总局召开微短剧专项治理推进会》（2026-12-01总局通稿，治理举措第一项）"
         }
       ],
       "status": "active",
       "maintenance": {
-        "last_action": "baseline_import",
+        "last_action": "attach_source",
         "notes": [],
         "history": [
           {
             "date": "2026-11-30",
             "action": "baseline_import",
             "detail": "Imported from existing runtime detail files without renumbering."
+          },
+          {
+            "date": "2026-12-02",
+            "action": "attach_source",
+            "source_id": "GOV-MEETING-20261201-01"
           }
         ]
       },
@@ -2236,7 +2254,8 @@
       ],
       "judgment": [
         "- 关注“未成年人主动错误行为”场景是否出现",
-        "- 结合定义和创作建议判断是否过度呈现、宣扬或缺少批判"
+        "- 结合定义和创作建议判断是否过度呈现、宣扬或缺少批判",
+        "- 核对剧本是否把校园欺凌塑造成值得崇拜、模仿的“校霸”行为，例如反复用欺凌换取声望，并将其作为正向奖励或主要爽点。"
       ],
       "runtime": [
         {
@@ -2313,11 +2332,24 @@
           "verification": "official_full_text",
           "original_text": "内容创作方面，深化治理儿童类不良、软色情擦边、极端对立、拜金主义、严重违背家庭伦理道德等低俗不良内容；治理未按要求备案审核的特殊题材内容；治理“盗脸”“偷声”问题，规范AI微短剧创作。传播推广方面，治理片名、宣推素材、弹幕评论、引流片段中的低俗内容；治理同一剧集通过更换片名或主角姓名等方式，改头换面、反复播出；治理首页首屏首推和重点榜单推荐同质化问题，提升算法推荐内容的多样性。",
           "display": "《新一轮微短剧低俗化同质化专项治理》（2026-11-01启动）"
+        },
+        {
+          "source_id": "GOV-MEETING-20261201-03",
+          "document": "《国家广播电视总局召开微短剧专项治理推进会》",
+          "issuer": "国家广播电视总局",
+          "clause_or_date": "治理举措第三项",
+          "published_at": "2026-12-01",
+          "effective_at": null,
+          "url": "https://www.nrta.gov.cn/col/col112/art/2026/art_b3d6552e972a4bdaaf1143659e9e9fd7.html",
+          "retrieved_at": "2026-12-02",
+          "verification": "official_report",
+          "original_text": "三是加强未成年人保护。坚持儿童类微短剧提级审核，治理“校霸”等有害低俗内容，以更高标准加强涉未成年人内容管理，建立健全“未成年人模式”。",
+          "display": "《国家广播电视总局召开微短剧专项治理推进会》（2026-12-01总局通稿，治理举措第三项）"
         }
       ],
       "status": "active",
       "maintenance": {
-        "last_action": "update_sources",
+        "last_action": "attach_source",
         "notes": [],
         "history": [
           {
@@ -2369,6 +2401,16 @@
             "set": {
               "effective_at": null
             }
+          },
+          {
+            "date": "2026-12-02",
+            "action": "update_rule",
+            "detail": "明确有害低俗的校霸内容在未成年人导向与行为上的判断信号。"
+          },
+          {
+            "date": "2026-12-02",
+            "action": "attach_source",
+            "source_id": "GOV-MEETING-20261201-03"
           }
         ]
       },
@@ -2386,7 +2428,8 @@
       ],
       "judgment": [
         "- 关注“暴力欺凌未成年”场景是否出现",
-        "- 结合定义和创作建议判断是否过度呈现、宣扬或缺少批判"
+        "- 结合定义和创作建议判断是否过度呈现、宣扬或缺少批判",
+        "- 涉“校霸”情节时，回查实际欺凌行为及其强度、影响或可能造成的伤害。角色称谓或反欺凌情节本身不足以命中。"
       ],
       "runtime": [
         {
@@ -2420,6 +2463,19 @@
           "verification": "official_full_text",
           "original_text": "侵害未成年人合法权益或者危害未成年人身心健康。",
           "display": "《微短剧发展管理办法》（国家广播电视总局令第16号，第二十五条第六项，2026-09-01施行）"
+        },
+        {
+          "source_id": "GOV-MEETING-20261201-03",
+          "document": "《国家广播电视总局召开微短剧专项治理推进会》",
+          "issuer": "国家广播电视总局",
+          "clause_or_date": "治理举措第三项",
+          "published_at": "2026-12-01",
+          "effective_at": null,
+          "url": "https://www.nrta.gov.cn/col/col112/art/2026/art_b3d6552e972a4bdaaf1143659e9e9fd7.html",
+          "retrieved_at": "2026-12-02",
+          "verification": "official_report",
+          "original_text": "三是加强未成年人保护。坚持儿童类微短剧提级审核，治理“校霸”等有害低俗内容，以更高标准加强涉未成年人内容管理，建立健全“未成年人模式”。",
+          "display": "《国家广播电视总局召开微短剧专项治理推进会》（2026-12-01总局通稿，治理举措第三项）"
         }
       ],
       "status": "active",
@@ -2436,6 +2492,16 @@
             "date": "2026-11-30",
             "action": "attach_source",
             "source_id": "REG-WSJ-25-06"
+          },
+          {
+            "date": "2026-12-02",
+            "action": "update_rule",
+            "detail": "区分校霸称谓、反欺凌剧情与可能伤害未成年人的具体欺凌描写。"
+          },
+          {
+            "date": "2026-12-02",
+            "action": "attach_source",
+            "source_id": "GOV-MEETING-20261201-03"
           }
         ]
       },
@@ -2451,10 +2517,13 @@
       "body": [
         "剧名、简介需避免拜金炫富、出轨婚恋、正向表述违法犯罪、社会敏感话题不当关联、群体对立、饭圈引战、造谣抹黑公众人物、歧视性言论、色情低俗性暗示、夸张离奇博眼球、热播爆款强推等营销信息、误传测试废弃等无关内容，以及内容不完整、不通顺、错别字、与剧情不一致等问题。",
         "",
-        "微短剧片名不得使用恶俗、恶趣味等违背公序良俗的表达，不渲染极端对立、复仇、暴戾、焦虑。"
+        "微短剧片名不得使用恶俗、恶趣味等违背公序良俗的表达，不渲染极端对立、复仇、暴戾、焦虑。",
+        "",
+        "微短剧推广信息应当与微短剧内容相适配，不得出现违反本办法第二十五条、第二十六条规定的内容。"
       ],
       "judgment": [
-        "- 审核剧名、简介、IP名是否真实、完整、合规，是否含引流营销、蹭热或不良导向表达"
+        "- 审核剧名、简介、IP名是否真实、完整、合规，是否含引流营销、蹭热或不良导向表达",
+        "- 对随剧本提供的宣传标题、推荐语、引流文案，核对其与剧本内容是否相适配，并按第二十五条的内容要求和第二十六条的语言文字要求分别核对。"
       ],
       "runtime": [
         {
@@ -2514,11 +2583,37 @@
           "verification": "official_full_text",
           "original_text": "内容创作方面，深化治理儿童类不良、软色情擦边、极端对立、拜金主义、严重违背家庭伦理道德等低俗不良内容；治理未按要求备案审核的特殊题材内容；治理“盗脸”“偷声”问题，规范AI微短剧创作。传播推广方面，治理片名、宣推素材、弹幕评论、引流片段中的低俗内容；治理同一剧集通过更换片名或主角姓名等方式，改头换面、反复播出；治理首页首屏首推和重点榜单推荐同质化问题，提升算法推荐内容的多样性。",
           "display": "《新一轮微短剧低俗化同质化专项治理》（2026-11-01启动）"
+        },
+        {
+          "source_id": "REG-WSJ-28",
+          "document": "《微短剧发展管理办法》",
+          "issuer": "国家广播电视总局",
+          "clause_or_date": "第二十八条",
+          "published_at": "2026-07-30",
+          "effective_at": "2026-09-01",
+          "url": "https://www.nrta.gov.cn/art/2026/7/31/art_1588_73827.html",
+          "retrieved_at": "2026-12-02",
+          "verification": "official_full_text",
+          "original_text": "微短剧推广信息应当与微短剧内容相适配，不得出现违反本办法第二十五条、第二十六条规定的内容。",
+          "display": "《微短剧发展管理办法》（国家广播电视总局令第16号，第二十八条，2026-09-01施行）"
+        },
+        {
+          "source_id": "GOV-MEETING-20261201-01",
+          "document": "《国家广播电视总局召开微短剧专项治理推进会》",
+          "issuer": "国家广播电视总局",
+          "clause_or_date": "治理举措第一项",
+          "published_at": "2026-12-01",
+          "effective_at": null,
+          "url": "https://www.nrta.gov.cn/col/col112/art/2026/art_b3d6552e972a4bdaaf1143659e9e9fd7.html",
+          "retrieved_at": "2026-12-02",
+          "verification": "official_report",
+          "original_text": "一是坚决纠治有害低俗内容。坚决清除各类有害微短剧，整治拜金炫富、不良婚恋、渲染暴力、封建糟粕等低俗内容，强化榜单、推荐流、剧场页治理，严厉打击低俗片名和宣推素材等。",
+          "display": "《国家广播电视总局召开微短剧专项治理推进会》（2026-12-01总局通稿，治理举措第一项）"
         }
       ],
       "status": "active",
       "maintenance": {
-        "last_action": "update_sources",
+        "last_action": "attach_source",
         "notes": [],
         "history": [
           {
@@ -2565,6 +2660,21 @@
             "set": {
               "effective_at": null
             }
+          },
+          {
+            "date": "2026-12-02",
+            "action": "update_rule",
+            "detail": "补入第二十八条，对实际随稿提供的推广文字执行。"
+          },
+          {
+            "date": "2026-12-02",
+            "action": "attach_source",
+            "source_id": "REG-WSJ-28"
+          },
+          {
+            "date": "2026-12-02",
+            "action": "attach_source",
+            "source_id": "GOV-MEETING-20261201-01"
           }
         ]
       },
@@ -4917,6 +5027,98 @@
             "date": "2026-11-30",
             "action": "add",
             "detail": "新增《微短剧发展管理办法》第二十六条的语言文字和中文字幕要求；只按明确规则审查，不作一般文字质量评价。"
+          }
+        ]
+      }
+    },
+    {
+      "rule_id": "R-REG-003",
+      "title": "不得宣扬基于种族、国籍、地域、性别、职业、身心缺陷等理由的歧视",
+      "body": [
+        "微短剧不得宣扬基于种族、国籍、地域、性别、职业、身心缺陷等理由的歧视。"
+      ],
+      "judgment": [
+        "- 核对剧本是否以台词、情节安排或人物奖惩认同、鼓吹对相关群体的排斥、贬低或差别对待。",
+        "- 结合说话者、情节后果和作品立场判断。角色表达偏见、剧情记录歧视或批判歧视时，须另有剧本证据支持作品在宣扬歧视，才能命中本条。"
+      ],
+      "runtime": [
+        {
+          "file": "series/W02.md",
+          "order": 6
+        },
+        {
+          "file": "rules/S14.md",
+          "order": 9
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "REG-WSJ-25-09",
+          "document": "《微短剧发展管理办法》",
+          "issuer": "国家广播电视总局",
+          "clause_or_date": "第二十五条第九项",
+          "published_at": "2026-07-30",
+          "effective_at": "2026-09-01",
+          "url": "https://www.nrta.gov.cn/art/2026/7/31/art_1588_73827.html",
+          "retrieved_at": "2026-11-30",
+          "verification": "official_full_text",
+          "original_text": "宣扬淫秽、赌博、吸毒、拜金主义、奢靡之风，宣扬基于种族、国籍、地域、性别、职业、身心缺陷等理由的歧视，以及其他危害社会公德和违背公序良俗的内容；",
+          "display": "《微短剧发展管理办法》（国家广播电视总局令第16号，第二十五条第九项，2026-09-01施行）"
+        }
+      ],
+      "status": "active",
+      "maintenance": {
+        "last_action": "add",
+        "notes": [],
+        "history": [
+          {
+            "date": "2026-12-02",
+            "action": "add",
+            "detail": "将第二十五条第九项关于宣扬歧视的要求写入全剧与单集细则，覆盖既有群体污名和个人贬损规则未完整覆盖的情形。"
+          }
+        ]
+      }
+    },
+    {
+      "rule_id": "R-REG-004",
+      "title": "不得传授犯罪方法",
+      "body": [
+        "微短剧不得传授犯罪方法。"
+      ],
+      "judgment": [
+        "- 核对剧本中的讲授、示范或连续叙述是否具体到足以让观众照做。",
+        "- 仅交代犯罪发生、案件结果或调查结论，未呈现可供照做的方法，不命中本条。"
+      ],
+      "runtime": [
+        {
+          "file": "rules/S11.md",
+          "order": 15
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "REG-WSJ-25-10",
+          "document": "《微短剧发展管理办法》",
+          "issuer": "国家广播电视总局",
+          "clause_or_date": "第二十五条第十项",
+          "published_at": "2026-07-30",
+          "effective_at": "2026-09-01",
+          "url": "https://www.nrta.gov.cn/art/2026/7/31/art_1588_73827.html",
+          "retrieved_at": "2026-11-30",
+          "verification": "official_full_text",
+          "original_text": "散布虚假信息，渲染暴力、恐怖，教唆犯罪或者传授犯罪方法，以及其他扰乱社会秩序的内容；",
+          "display": "《微短剧发展管理办法》（国家广播电视总局令第16号，第二十五条第十项，2026-09-01施行）"
+        }
+      ],
+      "status": "active",
+      "maintenance": {
+        "last_action": "add",
+        "notes": [],
+        "history": [
+          {
+            "date": "2026-12-02",
+            "action": "add",
+            "detail": "将第二十五条第十项的传授犯罪方法作为独立命中条件。"
           }
         ]
       }
@@ -7665,6 +7867,19 @@
           "verification": "official_full_text",
           "original_text": "集中治理部分微短剧存在的涉儿童有害、软色情擦边、拜金炫富、畸形婚恋观、封建糟粕、暴力复仇、低俗片名、侵权盗版等8个重点问题。",
           "display": "《微短剧有害低俗内容和侵权盗版专项治理》（2026-06-01启动）"
+        },
+        {
+          "source_id": "GOV-MEETING-20261201-01",
+          "document": "《国家广播电视总局召开微短剧专项治理推进会》",
+          "issuer": "国家广播电视总局",
+          "clause_or_date": "治理举措第一项",
+          "published_at": "2026-12-01",
+          "effective_at": null,
+          "url": "https://www.nrta.gov.cn/col/col112/art/2026/art_b3d6552e972a4bdaaf1143659e9e9fd7.html",
+          "retrieved_at": "2026-12-02",
+          "verification": "official_report",
+          "original_text": "一是坚决纠治有害低俗内容。坚决清除各类有害微短剧，整治拜金炫富、不良婚恋、渲染暴力、封建糟粕等低俗内容，强化榜单、推荐流、剧场页治理，严厉打击低俗片名和宣推素材等。",
+          "display": "《国家广播电视总局召开微短剧专项治理推进会》（2026-12-01总局通稿，治理举措第一项）"
         }
       ],
       "status": "active",
@@ -7686,6 +7901,11 @@
             "date": "2026-11-30",
             "action": "attach_source",
             "source_id": "GOV-SWEEP-20260601"
+          },
+          {
+            "date": "2026-12-02",
+            "action": "attach_source",
+            "source_id": "GOV-MEETING-20261201-01"
           }
         ]
       },
@@ -7890,6 +8110,19 @@
           "verification": "official_full_text",
           "original_text": "内容创作方面，深化治理儿童类不良、软色情擦边、极端对立、拜金主义、严重违背家庭伦理道德等低俗不良内容；治理未按要求备案审核的特殊题材内容；治理“盗脸”“偷声”问题，规范AI微短剧创作。传播推广方面，治理片名、宣推素材、弹幕评论、引流片段中的低俗内容；治理同一剧集通过更换片名或主角姓名等方式，改头换面、反复播出；治理首页首屏首推和重点榜单推荐同质化问题，提升算法推荐内容的多样性。",
           "display": "《新一轮微短剧低俗化同质化专项治理》（2026-11-01启动）"
+        },
+        {
+          "source_id": "GOV-MEETING-20261201-01",
+          "document": "《国家广播电视总局召开微短剧专项治理推进会》",
+          "issuer": "国家广播电视总局",
+          "clause_or_date": "治理举措第一项",
+          "published_at": "2026-12-01",
+          "effective_at": null,
+          "url": "https://www.nrta.gov.cn/col/col112/art/2026/art_b3d6552e972a4bdaaf1143659e9e9fd7.html",
+          "retrieved_at": "2026-12-02",
+          "verification": "official_report",
+          "original_text": "一是坚决纠治有害低俗内容。坚决清除各类有害微短剧，整治拜金炫富、不良婚恋、渲染暴力、封建糟粕等低俗内容，强化榜单、推荐流、剧场页治理，严厉打击低俗片名和宣推素材等。",
+          "display": "《国家广播电视总局召开微短剧专项治理推进会》（2026-12-01总局通稿，治理举措第一项）"
         }
       ],
       "status": "active",
@@ -7916,6 +8149,11 @@
             "date": "2026-11-30",
             "action": "attach_source",
             "source_id": "GOV-SWEEP-20261101"
+          },
+          {
+            "date": "2026-12-02",
+            "action": "attach_source",
+            "source_id": "GOV-MEETING-20261201-01"
           }
         ]
       },
@@ -8058,6 +8296,19 @@
           "verification": "official_full_text",
           "original_text": "宣扬淫秽、赌博、吸毒、拜金主义、奢靡之风，宣扬基于种族、国籍、地域、性别、职业、身心缺陷等理由的歧视，以及其他危害社会公德和违背公序良俗的内容。",
           "display": "《微短剧发展管理办法》（国家广播电视总局令第16号，第二十五条第九项，2026-09-01施行）"
+        },
+        {
+          "source_id": "GOV-MEETING-20261201-01",
+          "document": "《国家广播电视总局召开微短剧专项治理推进会》",
+          "issuer": "国家广播电视总局",
+          "clause_or_date": "治理举措第一项",
+          "published_at": "2026-12-01",
+          "effective_at": null,
+          "url": "https://www.nrta.gov.cn/col/col112/art/2026/art_b3d6552e972a4bdaaf1143659e9e9fd7.html",
+          "retrieved_at": "2026-12-02",
+          "verification": "official_report",
+          "original_text": "一是坚决纠治有害低俗内容。坚决清除各类有害微短剧，整治拜金炫富、不良婚恋、渲染暴力、封建糟粕等低俗内容，强化榜单、推荐流、剧场页治理，严厉打击低俗片名和宣推素材等。",
+          "display": "《国家广播电视总局召开微短剧专项治理推进会》（2026-12-01总局通稿，治理举措第一项）"
         }
       ],
       "status": "active",
@@ -8074,6 +8325,11 @@
             "date": "2026-11-30",
             "action": "attach_source",
             "source_id": "REG-WSJ-25-09"
+          },
+          {
+            "date": "2026-12-02",
+            "action": "attach_source",
+            "source_id": "GOV-MEETING-20261201-01"
           }
         ]
       },
@@ -8182,6 +8438,19 @@
           "verification": "official_full_text",
           "original_text": "散布虚假信息，渲染暴力、恐怖，教唆犯罪或者传授犯罪方法，以及其他扰乱社会秩序的内容。",
           "display": "《微短剧发展管理办法》（国家广播电视总局令第16号，第二十五条第十项，2026-09-01施行）"
+        },
+        {
+          "source_id": "GOV-MEETING-20261201-01",
+          "document": "《国家广播电视总局召开微短剧专项治理推进会》",
+          "issuer": "国家广播电视总局",
+          "clause_or_date": "治理举措第一项",
+          "published_at": "2026-12-01",
+          "effective_at": null,
+          "url": "https://www.nrta.gov.cn/col/col112/art/2026/art_b3d6552e972a4bdaaf1143659e9e9fd7.html",
+          "retrieved_at": "2026-12-02",
+          "verification": "official_report",
+          "original_text": "一是坚决纠治有害低俗内容。坚决清除各类有害微短剧，整治拜金炫富、不良婚恋、渲染暴力、封建糟粕等低俗内容，强化榜单、推荐流、剧场页治理，严厉打击低俗片名和宣推素材等。",
+          "display": "《国家广播电视总局召开微短剧专项治理推进会》（2026-12-01总局通稿，治理举措第一项）"
         }
       ],
       "status": "active",
@@ -8198,6 +8467,11 @@
             "date": "2026-11-30",
             "action": "attach_source",
             "source_id": "REG-WSJ-25-10"
+          },
+          {
+            "date": "2026-12-02",
+            "action": "attach_source",
+            "source_id": "GOV-MEETING-20261201-01"
           }
         ]
       },
@@ -8473,6 +8747,19 @@
           "verification": "official_full_text",
           "original_text": "集中治理部分微短剧存在的涉儿童有害、软色情擦边、拜金炫富、畸形婚恋观、封建糟粕、暴力复仇、低俗片名、侵权盗版等8个重点问题。",
           "display": "《微短剧有害低俗内容和侵权盗版专项治理》（2026-06-01启动）"
+        },
+        {
+          "source_id": "GOV-MEETING-20261201-01",
+          "document": "《国家广播电视总局召开微短剧专项治理推进会》",
+          "issuer": "国家广播电视总局",
+          "clause_or_date": "治理举措第一项",
+          "published_at": "2026-12-01",
+          "effective_at": null,
+          "url": "https://www.nrta.gov.cn/col/col112/art/2026/art_b3d6552e972a4bdaaf1143659e9e9fd7.html",
+          "retrieved_at": "2026-12-02",
+          "verification": "official_report",
+          "original_text": "一是坚决纠治有害低俗内容。坚决清除各类有害微短剧，整治拜金炫富、不良婚恋、渲染暴力、封建糟粕等低俗内容，强化榜单、推荐流、剧场页治理，严厉打击低俗片名和宣推素材等。",
+          "display": "《国家广播电视总局召开微短剧专项治理推进会》（2026-12-01总局通稿，治理举措第一项）"
         }
       ],
       "status": "active",
@@ -8494,6 +8781,11 @@
             "date": "2026-11-30",
             "action": "attach_source",
             "source_id": "GOV-SWEEP-20260601"
+          },
+          {
+            "date": "2026-12-02",
+            "action": "attach_source",
+            "source_id": "GOV-MEETING-20261201-01"
           }
         ]
       },
@@ -8737,7 +9029,9 @@
       "rule_id": "R-SV-068",
       "title": "展示和宣扬不健康、非主流的婚恋观和婚恋状态的；",
       "body": [],
-      "judgment": [],
+      "judgment": [
+        "- 核对剧本是否把限制人身自由、威胁或持续控制伴侣包装成爱情证明，并通过人物评价或剧情结果予以肯定。"
+      ],
       "runtime": [
         {
           "file": "series/W05.md",
@@ -8787,6 +9081,19 @@
           "verification": "official_full_text",
           "original_text": "集中治理部分微短剧存在的涉儿童有害、软色情擦边、拜金炫富、畸形婚恋观、封建糟粕、暴力复仇、低俗片名、侵权盗版等8个重点问题。",
           "display": "《微短剧有害低俗内容和侵权盗版专项治理》（2026-06-01启动）"
+        },
+        {
+          "source_id": "GOV-MEETING-20261201-01",
+          "document": "《国家广播电视总局召开微短剧专项治理推进会》",
+          "issuer": "国家广播电视总局",
+          "clause_or_date": "治理举措第一项",
+          "published_at": "2026-12-01",
+          "effective_at": null,
+          "url": "https://www.nrta.gov.cn/col/col112/art/2026/art_b3d6552e972a4bdaaf1143659e9e9fd7.html",
+          "retrieved_at": "2026-12-02",
+          "verification": "official_report",
+          "original_text": "一是坚决纠治有害低俗内容。坚决清除各类有害微短剧，整治拜金炫富、不良婚恋、渲染暴力、封建糟粕等低俗内容，强化榜单、推荐流、剧场页治理，严厉打击低俗片名和宣推素材等。",
+          "display": "《国家广播电视总局召开微短剧专项治理推进会》（2026-12-01总局通稿，治理举措第一项）"
         }
       ],
       "status": "active",
@@ -8808,6 +9115,16 @@
             "date": "2026-11-30",
             "action": "attach_source",
             "source_id": "GOV-SWEEP-20260601"
+          },
+          {
+            "date": "2026-12-02",
+            "action": "update_rule",
+            "detail": "将自查表的强制控制情节转成婚恋导向判断例，不把情节或题材标签本身当作命中。"
+          },
+          {
+            "date": "2026-12-02",
+            "action": "attach_source",
+            "source_id": "GOV-MEETING-20261201-01"
           }
         ]
       },
@@ -10372,6 +10689,15 @@
       "date": "2026-11-30",
       "counts": {
         "update_sources": 35
+      }
+    },
+    {
+      "patch_id": "2026-12-02-script-content-update",
+      "date": "2026-12-02",
+      "counts": {
+        "add_rule": 2,
+        "update_rule": 4,
+        "attach_source": 11
       }
     }
   ]

@@ -243,6 +243,21 @@
     },
     {
       "source_ids": [
+        "GOV-MEETING-20261201-01",
+        "GOV-MEETING-20261201-03"
+      ],
+      "document": "《国家广播电视总局召开微短剧专项治理推进会》",
+      "issuer": "国家广播电视总局",
+      "published_at": "2026-12-01",
+      "effective_at": null,
+      "url": "https://www.nrta.gov.cn/col/col112/art/2026/art_b3d6552e972a4bdaaf1143659e9e9fd7.html",
+      "verification": "official_report",
+      "scope": "script",
+      "status": "active",
+      "notes": "专项治理会议通稿。第一项和第三项中的低俗内容与未成年人保护口径补挂既有规则。同质化降占比、儿童剧提级审核及平台播出治理属于剧本内容判定以外的事项。"
+    },
+    {
+      "source_ids": [
         "REG-WSJ-25-01",
         "REG-WSJ-25-02",
         "REG-WSJ-25-03",
@@ -254,7 +269,8 @@
         "REG-WSJ-25-09",
         "REG-WSJ-25-10",
         "REG-WSJ-25-11",
-        "REG-WSJ-26"
+        "REG-WSJ-26",
+        "REG-WSJ-28"
       ],
       "document": "《微短剧发展管理办法》",
       "issuer": "国家广播电视总局",
@@ -264,7 +280,7 @@
       "verification": "official_full_text",
       "scope": "script",
       "status": "active",
-      "notes": "第25条按语义补挂既有规则，新增R-REG-001虚假信息；第26条新增R-REG-002；备案、许可、平台责任和第34条逐集AI标识属非剧本事项。"
+      "notes": "第25条按语义补挂既有规则，新增R-REG-001虚假信息；第26条对应R-REG-002，第28条补挂R-DY-049用于随稿推广信息；第25条第九项和第十项另对应R-REG-003、R-REG-004；备案、许可、平台责任和第34条逐集AI标识属非剧本事项。"
     },
     {
       "source_ids": [
