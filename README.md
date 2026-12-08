@@ -76,7 +76,7 @@
 
 ### 1. 短剧创作工作台（纯文本直审模式，零依赖）
 - **影策（open-ai-canvas）**：在「技能库」选择从 GitHub 导入本仓库链接 `https://github.com/QAyong/drama-script-review`，即可在对话中用 `@技能` 调用或挂载到制作台步骤。
-- **Toonflow**：在「设置 → 插件市场」搜索安装，或下载本仓库 Release 中的 `drama-script-review-skill.zip` 导入，无需本地安装 Python。
+- **Toonflow**：下载本仓库 [Release](https://github.com/QAyong/drama-script-review/releases/latest) 中的 `drama-script-review-skill.zip` 导入，或解压放入项目工作区 `skill/` 目录，无需本地安装 Python。
 
 ### 2. 本地智能体（脚本增强模式，推荐用于长剧本）
 适用于 **XTLaw、Claude Code、Codex、OpenClaw** 等具备本地工作区与 Python 环境的智能体：
@@ -125,6 +125,16 @@ AI Skill 免费开源，帮创作者和团队低成本完成**送审前初筛**�
 | `references/` | 两份短清单、骨架卡模板，以及按需加载的 174 条规则文件 |
 | `scripts/` | 切集版式体检、无损校验、引文核验与规则库维护脚本（纯 Python 标准库） |
 | `maintenance/` | 规则主库与法源版本登记册（仅维护规则时使用，审剧本时不加载） |
+
+## 兼容的开源项目与生态
+
+本 Skill 遵循标准 `SKILL.md` 规范，一套仓库即可在以下开源 AI 短剧创作平台及通用智能体中同步使用：
+
+| 项目 / 平台 | 仓库 / 入口 | 同步使用方式 |
+| --- | --- | --- |
+| **影策（open-ai-canvas）** | [ddcat-ai/open-ai-canvas](https://github.com/ddcat-ai/open-ai-canvas) | 技能库直接从 GitHub 导入本仓库链接，对话中 `@技能` 调用（纯文本直审，无需 Python） |
+| **Toonflow** | [HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app) | 下载 [Release 纯净包](https://github.com/QAyong/drama-script-review/releases/latest) 放入工作区 `skill/` 目录或通过桌面安装协议导入 |
+| **通用智能体客户端** | XTLaw / Claude Code / Codex / OpenClaw | 安装至对应 `skills/` 目录，自动启用 Python 无损切集与引文确定性核验模式 |
 
 ## 开源许可
 

@@ -29,6 +29,14 @@ This skill covers script-text content compliance screening only. It does not cov
 
 For full Chinese documentation, regulatory source list, and legal compliance support, see [README.md](README.md).
 
+## Compatible Open-Source Projects
+
+This skill follows the standard `SKILL.md` layout and works directly across multiple open-source AI short-drama studios and coding agents:
+
+- **open-ai-canvas (影策)** ([ddcat-ai/open-ai-canvas](https://github.com/ddcat-ai/open-ai-canvas)): Import directly from GitHub in the Skills library and invoke via `@skill` (direct text mode, no Python required).
+- **Toonflow** ([HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app)): Drop the [latest release zip](https://github.com/QAyong/drama-script-review/releases/latest) into the workspace `skill/` directory or install via desktop protocol.
+- **Local Coding Agents** (XTLaw, Claude Code, Codex, OpenClaw): Install into `skills/` to enable full Python split verification and deterministic quote/rule checking.
+
 ## License
 
 Apache License 2.0. See [LICENSE](LICENSE).
