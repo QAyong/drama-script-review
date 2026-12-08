@@ -1,10 +1,26 @@
 # 短剧剧本合规审查（drama-script-review）
 
-[English](README.en.md) · [未来计划](#未来计划) · [快速安装与使用](#快速安装与使用) · [覆盖法规](#覆盖的法规与审核标准) · [适用边界](#适用边界) · [法律合规支持](#作者与法律合规支持)
+[English](README.en.md) · [快速安装与使用](#快速安装与使用) · [未来计划](#未来计划) · [覆盖法规](#覆盖的法规与审核标准) · [适用边界](#适用边界) · [法律合规支持](#作者与法律合规支持)
 
 面向中国大陆微短剧、AI 漫剧的开源剧本合规审查 Skill。依据广电总局现行规章、专项治理管理提示、行业协会审核细则及抖音/红果平台创作标准（已拆解为 **174 条**可执行剧本规则），在送审前把剧本文字阶段的合规风险先拦下来。
 
 > **只做内容合规判断**：不给节奏、爽点或故事好不好看打分，不改写剧本，不使用「必须改」「建议改」「无法判断」等模糊标签。每一条命中都必须对应**逐字剧本引文**与**明确规则出处**。
+
+## 快速安装与使用
+
+本 Skill 支持**双运行模式**，一套仓库同时适配通用智能体客户端与短剧创作工作台：
+
+### 1. 通用智能体客户端（WorkBuddy / Claude Code / ChatGPT / 豆包办公 / 千问办公）
+直接把本仓库发给智能体即可安装与调用，参考提示词：
+> 「帮我安装这个短剧合规审核技能 `https://github.com/QAyong/drama-script-review`，并用它审查我发给你的剧本」
+
+具备本地工作区与 Python 环境的客户端会自动启用无损切集校验与 `verify_and_merge.py` 引文/规则核验，生成 `report-brief.md` 与 `report.md`；无 Python 环境则自动走纯文本直审模式。手上只有前几集也能先审，报告会自动声明审查范围。
+
+### 2. 短剧创作工作台（纯文本直审模式，零依赖）
+- **影策（open-ai-canvas）**：在「技能库」选择从 GitHub 导入本仓库链接 `https://github.com/QAyong/drama-script-review`，即可在对话中用 `@技能` 调用或挂载到制作台步骤。
+- **Toonflow**：下载本仓库 [Release](https://github.com/QAyong/drama-script-review/releases/latest) 中的 `drama-script-review-skill.zip` 导入，或解压放入项目工作区 `skill/` 目录，无需本地安装 Python。
+
+---
 
 ## 未来计划
 
@@ -67,22 +83,6 @@
 | **平台创作建议** | 抖音／红果《真人微短剧内容创作建议》《动画微短剧（漫剧）内容创作建议》（2026-04-07 版） | 真人剧与漫剧的平台内容安全与价值导向要求 |
 
 > 支持二次扩展：仓库内置 `scripts/rule_library.py`，制作公司或平台可基于自有审核口径增补规则并自动校验同步，维护说明见 [maintenance/README.md](maintenance/README.md)。
-
----
-
-## 快速安装与使用
-
-本 Skill 支持**双运行模式**，一套仓库同时适配本地 Agent 与短剧创作工作台：
-
-### 1. 短剧创作工作台（纯文本直审模式，零依赖）
-- **影策（open-ai-canvas）**：在「技能库」选择从 GitHub 导入本仓库链接 `https://github.com/QAyong/drama-script-review`，即可在对话中用 `@技能` 调用或挂载到制作台步骤。
-- **Toonflow**：下载本仓库 [Release](https://github.com/QAyong/drama-script-review/releases/latest) 中的 `drama-script-review-skill.zip` 导入，或解压放入项目工作区 `skill/` 目录，无需本地安装 Python。
-
-### 2. 通用智能体客户端（本地安装与脚本增强模式）
-适用于 **WorkBuddy、Claude Code、ChatGPT、豆包办公、千问办公** 等支持 Skills 的智能体客户端：
-- 直接把本仓库发给智能体即可自动安装与调用，参考提示词：
-  > 「帮我安装这个短剧合规审核技能 `https://github.com/QAyong/drama-script-review`，并用它审查我发给你的剧本」
-- 具备本地工作区与 Python 环境的客户端会自动启用无损切集校验与 `verify_and_merge.py` 引文/规则核验，生成 `report-brief.md` 与 `report.md`；无 Python 环境则自动走纯文本直审模式。手上只有前几集也能先审，报告会自动声明审查范围。
 
 ---
 
