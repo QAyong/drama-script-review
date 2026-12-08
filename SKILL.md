@@ -22,9 +22,17 @@ Before Step 0 or Step 1, check whether the input contains readable script text.
 
 Do not read `references/series/` or `references/rules/` before the matching checklist selects them. Never read `maintenance/` during review; it holds the maintenance master and source registry, not review rules.
 
+### Execution mode
+
+Choose one mode before Step 0 based on the host environment and input size:
+
+- **Script-backed workspace mode**: Use when the host can write local workspace files and run Python, AND the input is a file (`.txt`, `.md`, `.docx`), a folder of episode files, or a script with more than 3 episodes. Use `<work_dir>` state files and run the narrow-bridge Python scripts in Steps 0 and 4.
+- **Direct text mode (no shell / no Python / short 1–3 episode paste)**: Use when the host does not provide Python or a writable workspace (for example, canvas or studio agents such as 影策 or Toonflow Skill-only mode), or when the input is a short pasted excerpt of 1–3 episodes. Do not call `scripts/*.py` or fabricate script runs. Follow the same review order in-turn (plot skeleton for >3 episodes → Step 1 whole-series → Step 2 episode-by-episode → Step 3 skeleton re-review → Step 4 manual verification). If a long script exceeds what fits reliably in context, review it in explicit episode batches and declare the covered range rather than silently skipping episodes.
+
 ### Step 0: Preprocess (inline condition)
 
-- If the input is a file (`.txt`, `.md`, `.docx`), a folder of episode files, or a script with more than 3 episodes: run Step 0a and 0b. Otherwise (short pasted excerpt of 1–3 episodes), skip Step 0 and review directly in Steps 1–4.
+- **Script-backed workspace mode**: Run Step 0a and Step 0b.
+- **Direct text mode**: Skip Step 0a (use the episode boundaries already present in the user's input or studio nodes, and record how boundaries were determined if not explicitly numbered). If the input has more than 3 episodes, still run Step 0b in-turn to build the plot skeleton before Step 1; for 1–3 episodes, skip Step 0 entirely and review directly in Steps 1–4.
 
 1. **0a. Split verbatim — you decide the boundaries, the script proves nothing was lost (narrow bridge):**
    Script formats vary wildly (`第一集`, `第1集：副标题`, `EP01`, `1-1 日 内 客厅`, `【上集】`, separators only, no markers at all). No fixed regex can cover them, so **do not let a script guess boundaries for you**. Three moves:
@@ -117,24 +125,26 @@ Genre is not a reason to drop or keep. A ghost story is not exempt, and one ghos
 
 ### Step 4: Verification ring and delivery
 
-- **In `<work_dir>` mode (narrow bridge — run script):**
+- **In script-backed workspace mode (`<work_dir>` — run script):**
   ```powershell
   python scripts/verify_and_merge.py "<work_dir>"
   ```
   If exit code is non-zero, inspect the returned errors (`MISSING_EPISODE_REVIEWS`, `QUOTE_NOT_FOUND`, `INVALID_RULE_ID`, `FORBIDDEN_LABEL`, `MISSING_REQUIRED_FIELD`, `MISSING_SUMMARY`), jump back to the offending `reviews/*.json` to fix (re-quoting verbatim from `meta.md` / `episodes/Exx.md` or removing unsupported items), and re-run until exit code is `0` and `<work_dir>/report.md` is generated.
-- **In short pasted mode (no `<work_dir>`):** Manually verify every finding has a verbatim quote, a valid active rule ID (or W01 question), cross-layer duplicate quotes removed, and zero forbidden labels.
+- **In direct text mode (no `<work_dir>` or no Python):** Manually verify every finding has: (1) an exact verbatim quote copied from the supplied script, (2) a valid active rule ID (or W01 question) from an opened rule file, (3) `规则来源` and `规则原文` copied verbatim from that opened rule file, (4) cross-layer duplicate quotes removed, and (5) zero forbidden labels (`必须改`, `建议改`, `无法判断`). Add one short note in `审查说明` stating that deterministic script verification was not run in this environment (and for long scripts, that `scripts/verify_and_merge.py` can be run locally with Python for deterministic checks).
 
 ## Evidence & completion contract
 
-- **What counts as a match**: Every finding needs `集`, a verbatim `引文` from the script, a `规则` ID from the opened file (or one of the three questions in `series/W01.md`), and a one-sentence `why` linking the quote to the rule. No verbatim quote, no finding. Weak matches and items awaiting verification go to `pending`, never to `findings`. The script copies the rule source and rule text from the rule files into the report; never write them yourself.
+- **What counts as a match**: Every finding needs `集`, a verbatim `引文` from the script, a `规则` ID from the opened file (or one of the three questions in `series/W01.md`), and a one-sentence `why` linking the quote to the rule. No verbatim quote, no finding. Weak matches and items awaiting verification go to `pending`, never to `findings`. In script-backed workspace mode, the script copies the rule source and rule text from the rule files into the report—never write them yourself. In direct text mode, copy `规则来源` and `规则原文` verbatim from the opened rule file; never paraphrase or recall them from memory.
 - **Reject shortcuts**: Use the checklist to select rules and the skeleton card to trace the plot and locate passages. Establish findings against the selected rule and the original script. Copy report quotations from `meta.md` or the episode text. Apply the same rules to power fantasies and revenge stories, and keep the two review passes and their rule files separate.
-- **Not done until**: (1) All episodes in `manifest.json` have review files (or partial scope is explicitly declared), (2) Step 3 has kept, requoted, or dropped every existing finding without adding any, (3) `verify_and_merge.py` exits `0` in `<work_dir>` mode, and (4) final output matches the format below with no severity tags or quality commentary.
+- **Not done until**: (1) All episodes in scope have been reviewed (matching `manifest.json` in workspace mode, or with partial scope explicitly declared), (2) Step 3 has kept, requoted, or dropped every existing finding without adding any, (3) Step 4 verification passes (`verify_and_merge.py` exits `0` in workspace mode, or manual verification completes in direct text mode), and (4) final output matches the format below with no severity tags or quality commentary.
 
 ## Output
 
-`verify_and_merge.py` generates two files in `<work_dir>`; do not rewrite them by hand:
+In script-backed workspace mode, `verify_and_merge.py` generates two files in `<work_dir>`; do not rewrite them by hand:
 
 - `report.md` — full report: title, `> 审查范围` line, 审查概览, 审查结论, 全剧骨架命中, 单集正文命中, 待核事项, 审查说明. Each finding shows 定位来源, 剧本引文, 规则来源, 规则原文 (copied by script from the rule files) and 命中依据 (your `why`). No findings: 命中明细 = `无`.
 - `report-brief.md` — short chat-facing summary linking to `report.md`.
 
 In the reply, show `report-brief.md` and link `report.md`.
+
+In direct text mode, output the Chinese report directly in the reply using the same `report.md` sections (`> 审查范围`, 审查概览, 审查结论, 全剧骨架命中, 单集正文命中, 待核事项, 审查说明) and per-finding fields (`定位来源`, `剧本引文`, `规则来源`, `规则原文`, `命中依据`). No findings: 命中明细 = `无`.
