@@ -78,12 +78,11 @@
 - **影策（open-ai-canvas）**：在「技能库」选择从 GitHub 导入本仓库链接 `https://github.com/QAyong/drama-script-review`，即可在对话中用 `@技能` 调用或挂载到制作台步骤。
 - **Toonflow**：下载本仓库 [Release](https://github.com/QAyong/drama-script-review/releases/latest) 中的 `drama-script-review-skill.zip` 导入，或解压放入项目工作区 `skill/` 目录，无需本地安装 Python。
 
-### 2. 本地智能体（脚本增强模式，推荐用于长剧本）
-适用于 **XTLaw、Claude Code、Codex、OpenClaw** 等具备本地工作区与 Python 环境的智能体：
-- 将本仓库放入对应平台的 `skills/` 目录；
-- 发送 `.docx` / `.md` / `.txt` 剧本文件或分集文件夹，直接说：
-  > 「用 `drama-script-review` 帮我审一下这个本子」
-- 自动运行无损切集校验与 `verify_and_merge.py` 引文/规则核验，生成 `report-brief.md` 与 `report.md`。手上只有前几集也能先审，报告会自动声明审查范围。
+### 2. 通用智能体客户端（本地安装与脚本增强模式）
+适用于 **WorkBuddy、Claude Code、ChatGPT、豆包办公、千问办公** 等支持 Skills 的智能体客户端：
+- 直接把本仓库发给智能体即可自动安装与调用，参考提示词：
+  > 「帮我安装这个短剧合规审核技能 `https://github.com/QAyong/drama-script-review`，并用它审查我发给你的剧本」
+- 具备本地工作区与 Python 环境的客户端会自动启用无损切集校验与 `verify_and_merge.py` 引文/规则核验，生成 `report-brief.md` 与 `report.md`；无 Python 环境则自动走纯文本直审模式。手上只有前几集也能先审，报告会自动声明审查范围。
 
 ---
 
@@ -134,7 +133,7 @@ AI Skill 免费开源，帮创作者和团队低成本完成**送审前初筛**�
 | --- | --- | --- |
 | **影策（open-ai-canvas）** | [ddcat-ai/open-ai-canvas](https://github.com/ddcat-ai/open-ai-canvas) | 技能库直接从 GitHub 导入本仓库链接，对话中 `@技能` 调用（纯文本直审，无需 Python） |
 | **Toonflow** | [HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app) | 下载 [Release 纯净包](https://github.com/QAyong/drama-script-review/releases/latest) 放入工作区 `skill/` 目录或通过桌面安装协议导入 |
-| **通用智能体客户端** | XTLaw / Claude Code / Codex / OpenClaw | 安装至对应 `skills/` 目录，自动启用 Python 无损切集与引文确定性核验模式 |
+| **通用智能体客户端** | WorkBuddy / Claude Code / ChatGPT / 豆包办公 / 千问办公 | 直接发送提示词：「帮我安装这个短剧合规审核技能 `https://github.com/QAyong/drama-script-review`，并用它审查我发给你的剧本」 |
 
 ## 开源许可
 

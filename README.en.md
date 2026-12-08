@@ -20,7 +20,7 @@ Alongside maintaining mainland China regulatory updates, we plan to expand into 
 
 ## Execution modes
 
-- **Script-backed workspace mode** (XTLaw, Claude Code, Codex, OpenClaw, etc. with Python and a local workspace): runs verbatim split verification and `verify_and_merge.py` for deterministic quote/rule verification.
+- **Script-backed workspace mode** (WorkBuddy, Claude Code, and other environments with Python and a local workspace): runs verbatim split verification and `verify_and_merge.py` for deterministic quote/rule verification.
 - **Direct text mode** (studio/canvas platforms without Python or shell access, such as 影策 / open-ai-canvas and Toonflow Skill-only mode): skips `scripts/*.py` and runs the same review passes directly in chat with zero runtime dependencies.
 
 ## Scope & Disclaimer
@@ -35,7 +35,7 @@ This skill follows the standard `SKILL.md` layout and works directly across mult
 
 - **open-ai-canvas (影策)** ([ddcat-ai/open-ai-canvas](https://github.com/ddcat-ai/open-ai-canvas)): Import directly from GitHub in the Skills library and invoke via `@skill` (direct text mode, no Python required).
 - **Toonflow** ([HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app)): Drop the [latest release zip](https://github.com/QAyong/drama-script-review/releases/latest) into the workspace `skill/` directory or install via desktop protocol.
-- **Local Coding Agents** (XTLaw, Claude Code, Codex, OpenClaw): Install into `skills/` to enable full Python split verification and deterministic quote/rule checking.
+- **General Agent Clients** (WorkBuddy, Claude Code, ChatGPT, Doubao Office, Qwen Office): Prompt your agent directly: `"Install this short-drama compliance review skill from https://github.com/QAyong/drama-script-review and use it to review the script I provide."`
 
 ## License
 
